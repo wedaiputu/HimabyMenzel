@@ -28,26 +28,26 @@ export default function EventsSection({ scrollTo }) {
       <div className="events-cols">
         <div className="events-col">
           <div className="idx">01</div>
-          <h3 className="serif">Dining</h3>
+          <h3>Dining</h3>
           <p>A contemporary Asian Fusion experience.</p>
         </div>
         <div className="events-col">
           <div className="idx">02</div>
-          <h3 className="serif">Stay</h3>
+          <h3>Stay</h3>
           <p>Private suites in the Kintamani landscape.</p>
         </div>
         <div className="events-col">
           <div className="idx">03</div>
-          <h3 className="serif">Celebrate</h3>
+          <h3>Celebrate</h3>
           <p>Intimate moments with a mountain view.</p>
         </div>
         <div className="events-col">
           <div className="idx">04</div>
-          <h3 className="serif">Gather</h3>
+          <h3>Gather</h3>
           <p>Private, corporate and community occasions.</p>
         </div>
       </div>
-
+      
       <div className="beauty-split">
         <div className="beauty-panel">
           <Art

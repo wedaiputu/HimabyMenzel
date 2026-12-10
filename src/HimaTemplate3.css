@@ -40,7 +40,7 @@
 :root {
   /* Colors */
   --cream: #f7f4ec;
-  --taupe: #a89c86;
+  --taupe: #595446;
   --taupe-deep: #928572;
   --ink: #201c17;
   --ink-soft: rgba(32, 28, 23, 0.68);
@@ -170,15 +170,15 @@ html {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 14px 26px;
+  gap: 2px;
+  padding: 8px 10px;
   border-radius: 10px;
   border: none;
   background: var(--ink);
   color: var(--cream);
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.1em;
+  font-size: 10px;
+  font-weight: 300;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   text-decoration: none;
   cursor: pointer;
@@ -197,7 +197,7 @@ html {
 
 /* Matching exact picture styling */
 .pill-btn--light {
-  background: var(--amber); /* #875c3f */
+  background: #ff7b00; /* #875c3f */
   color: #ffffff;
 }
 
@@ -416,14 +416,14 @@ html {
 .hero-bar-left p {
   font-family: var(--font-hero-heading);
   font-weight: 300;
-  font-size: clamp(18px, 1.6vw, 22px);
-  max-width: 30ch;
+  font-size: clamp(12px, 1.6vw, 15px);
+  max-width: 40ch;
   margin-bottom: 22px;
 }
 
 .hero-bar-actions {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
@@ -439,8 +439,8 @@ html {
   font-family: var(--font-hero-heading);
   font-weight: 300;
   font-style: normal;
-  font-size: clamp(17px, 1.5vw, 21px);
-  max-width: 30ch;
+  font-size: clamp(12px, 1.5vw, 16px);
+  max-width: 40ch;
 }
 
 .hero-bar-right .hours {
@@ -466,17 +466,17 @@ html {
 
 .screen-split {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  height: 142vh;
+  grid-template-columns: 1.15fr 0.85fr;
+  height: 100vh;
 }
 
 .screen-copy {
   background: var(--taupe);
-  padding: 40px 6%;
+  padding: 10px 20%;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  color: var(--cream);
+  color: white;
   overflow: hidden;
 }
 
@@ -487,17 +487,18 @@ html {
 .screen-copy h1,
 .screen-copy h2 {
   font-family: var(--font-h1);
-  font-weight: 400;
-  font-size: clamp(44px, 5.6vw, 76px);
+  font-weight: 200;
+  font-size: clamp(42px, 5.6vw, 76px);
   line-height: 0.98;
   margin: 22px 0 26px;
   color: var(--cream);
 }
 
 .screen-copy p {
-  max-width: 42ch;
-  font-size: 18px;
-  line-height: 1.6;
+  max-width: 50ch;
+  font-weight: 100;
+  font-size: 16px;
+  line-height: 1.4;
   color: var(--dark-soft);
 }
 
@@ -554,23 +555,28 @@ html {
     rgba(20, 17, 12, 0.1) 60%,
     rgba(20, 17, 12, 0.55) 100%
   );
+  
 }
 
+.dining-heading{
+padding-left: 6%;
+}
 .dining-screen .dining-heading,
 .dining-screen .dining-foot {
   position: relative;
   z-index: 3;
+  
 }
 
 .dining-heading h1,
 .dining-heading h2 {
   font-family: var(--font-h1);
-  font-weight: 400;
+  font-weight: 300;
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 16px;
-  font-size: clamp(44px, 6.4vw, 88px);
+  font-size: clamp(40px, 6.4vw, 88px);
   line-height: 1;
 }
 
@@ -585,87 +591,124 @@ html {
 .dining-foot {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  /* justify-content: space-between; */
+  font-size: 16px;
+  font-weight: 500;
   gap: 20px;
   flex-wrap: wrap;
 }
 
 .dining-foot .hours-line {
-  font-size: 12.5px;
+  font-size: 18px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   font-weight: 500;
 }
-
 /* ==========================================
-   SUITES EXPERIENCE (03)
+   SUITES EXPERIENCE (03) – full-bleed hero
    ========================================== */
 .suites-screen {
-  background: var(--taupe);
-  padding: 90px 0 50px;
-}
-
-.suites-screen-head {
-  max-width: 640px;
-  margin-bottom: 46px;
-  padding: 0 5%;
-}
-
-.suites-screen-head h1,
-.suites-screen-head h2 {
-  font-family: var(--font-h1);
-  font-weight: 400;
-  font-size: clamp(44px, 5.6vw, 76px);
-  line-height: 0.98;
-  margin: 22px 0 20px;
-}
-
-.suites-screen-head p {
-  font-size: 16px;
-  color: var(--ink-soft);
-  max-width: 44ch;
-}
-
-.suite-strip {
-  display: flex;
-  gap: 5px;
-  box-sizing: border-box;
-  padding: 0 14px;
-  height: 46vh;
-  min-height: 300px;
-  width: 100vw;
-  margin-left: 50%;
-  transform: translateX(-50%);
-}
-
-.suite-strip-panel {
-  flex: 1 1 0;
-  overflow: hidden;
   position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  background: var(--taupe);
+  color: #fff;
 }
 
-.suite-strip-panel:nth-child(5) {
-  flex: 2.1 1 0;
-}
-
-.suite-strip-panel img {
+.suites-screen-bg {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
 }
 
-.suites-screen-foot {
-  display: flex;
-  justify-content: flex-end;
-  padding: 26px 5% 10px;
+/* soft darkening so white text stays readable on the bright bedding */
+.suites-screen-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgba(20, 12, 6, 0.55) 0%, rgba(20, 12, 6, 0) 45%),
+    linear-gradient(to bottom, rgba(20, 12, 6, 0.35) 0%, rgba(20, 12, 6, 0) 18%);
 }
 
+/* text block: bottom right, right-aligned */
+.suites-screen-head {
+  position: absolute;
+  right: 4.5%;
+  bottom: 5%;
+  max-width: min(640px, 90vw);
+  margin: 0;
+  padding: 0;
+  text-align: right;
+  z-index: 2;
+}
+
+.suites-screen-head .eyebrow-num {
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-size: clamp(14px, 1.4vw, 20px);
+}
+
+.suites-screen-head h2 {
+  font-family: var(--font-h1);
+  font-weight: 400;
+  font-size: clamp(48px, 6.4vw, 96px);
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin: 10px 0 18px;
+}
+
+.suites-screen-head p {
+  font-size: clamp(15px, 1.4vw, 20px);
+  line-height: 1.7;
+  color: #fff;
+  max-width: 42ch;
+  margin: 0 0 0 auto;
+}
+
+/* Book Now: bottom left, orange pill */
+.suites-screen .suites-screen-cta {
+  position: absolute;
+  left: 4.2%;
+  bottom: 9%;
+  z-index: 2;
+  background: var(--accent, #ea780d);
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 5px 14px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .suites-screen-head {
+    right: 6%;
+    left: 6%;
+    bottom: 14%;
+    max-width: none;
+  }
+  .suites-screen .suites-screen-cta {
+    left: 6%;
+    bottom: 5%;
+  }
+}
 /* ==========================================
    EVENTS (04)
    ========================================== */
 .events-screen {
-  background: var(--dark);
+  background: #595446;
   color: var(--cream);
   padding: 120px 6% 0;
 }
@@ -2312,4 +2355,72 @@ html {
 @media (prefers-reduced-motion: reduce) {
   .lux-glow { animation: none; }
   .lux * { transition: none !important; }
+}
+
+/* KINTAMANI SECTION */
+.kintamani-screen {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  background: var(--taupe);
+  color: #fff;
+  border-bottom: clamp(14px, 1.7vw, 24px) solid #151310;
+  box-sizing: border-box;
+}
+
+.kintamani-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+
+/* soft shade so the white headline stays readable over the chairs */
+.kintamani-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgba(15, 12, 8, 0.5) 0%,
+    rgba(15, 12, 8, 0) 45%
+  );
+}
+
+/* label, headline and strapline stacked at the bottom left */
+.kintamani-caption {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: clamp(24px, 3.6vw, 56px);
+  z-index: 2;
+}
+
+.kintamani-caption .eyebrow-num {
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  font-size: clamp(15px, 1.5vw, 26px);
+}
+
+.kintamani-caption h2 {
+  font-family: var(--font-h1);
+  font-weight: 400;
+  font-size: clamp(44px, 7.2vw, 136px);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin: 4px 0 clamp(10px, 1.4vw, 22px);
+}
+
+.kintamani-caption p {
+  font-size: clamp(13px, 1.1vw, 19px);
+  color: #fff;
+  margin: 0;
 }

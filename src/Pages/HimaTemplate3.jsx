@@ -10,7 +10,10 @@ import Hero from "../Components/Hero";
 import ExperienceSection from "../Components/ExperienceSection";
 import DiningSection from "../Components/DiningSection";
 import SuitesSection from "../Components/SuitesSection";
-import EventsSection from "../Components/EventsSection";
+import SuitesSection2 from "../Components/SuitesSection2";
+// import EventsSection from "../Components/EventsSection";
+import KintamaniSection from "../Components/KintamaniSection";
+import KintamaniSection2 from "../Components/KintamaniSection2";
 import BookSection from "../Components/BookSection";
 import Footer from "../Components/Footer";
 
@@ -76,7 +79,11 @@ export default function HimaTemplate3() {
       <ExperienceSection />
       <DiningSection />
       <SuitesSection suiteCountWord={suiteCountWord} />
-      <EventsSection scrollTo={scrollTo} />
+      <SuitesSection2 suiteCountWord={suiteCountWord} />
+      {/* <EventsSection scrollTo={scrollTo} /> */}
+      
+      <KintamaniSection />
+      <KintamaniSection2/>
       <BookSection />
       <Footer />
     </div>
